@@ -1,0 +1,52 @@
+{
+  "id": "grifone",
+  "nome": "GRIFONE",
+  "versione": "1.7.1",
+  "tag": "v1.7.1",
+  "pacchetto": "rp-grifone",
+  "comando": "rp-grifone",
+  "sottotitolo": "",
+  "a_cosa_serve": "**Il grifone, metà aquila e metà leone: occhio dall'alto e artigli sul bersaglio.**",
+  "punti": [
+    "🪟 **Finestre interne:** Shell Comandi, Target Monitor, War Room, Planisfero, Firewall e Catena dei nodi si spostano e si ridimensionano; massimizzandone una le altre vanno a icona, e GRIFONE ricorda dove le avevi lasciate.",
+    "🎯 **Un bersaglio per tutto:** host o IP nella barra in alto; arriva alla shell (`$TARGET`), a `rp-target` e a T3MP3ST, e i comandi ancora sul bersaglio vecchio si possono rilanciare sul nuovo.",
+    "💻 **Shell sul bersaglio:** bash, zsh o fish a scelta, con ricerca nell'output, salvataggio su file, zoom e link cliccabili.",
+    "🗺️ **Rotta sulla mappa:** il planisfero di ARIANNA con il tour degli hop, una tessera con lo stato quando la finestra è piccola e la mappa viva quando è grande.",
+    "🔗 **Catena dei nodi:** ogni hop con luogo, provider e latenza; un clic lo evidenzia sulla mappa, il tasto destro lo usa come bersaglio o ne copia l'IP.",
+    "🧱 **Firewall dal vivo:** traffico in ingresso e in uscita in tempo reale, pacchetti bloccati dai log e contatori delle regole, in sola lettura.",
+    "⚔️ **War Room:** pannello del framework di red teaming T3MP3ST, installato su richiesta nella cartella dell'utente, con backend cloud (OpenRouter) o locale (Ollama).",
+    "📚 **Libreria di finestre:** terminali e pannelli sul bersaglio (whois, DNS, header HTTP…) creati al volo e salvati per riusarli.",
+    "🐧 **Red Penguin Software:** tema giorno/notte comune, chiavi API da IGLOO, esporta/importa dei parametri, Credits."
+  ],
+  "scheda_extra": [
+    "## Cosa serve\n\n- Debian 13, LMDE 7 o derivate, con desktop grafico.\n- **ARIANNA** (richiesta: mappa e catena dei nodi); le altre dipendenze (GTK 3, VTE, WebKitGTK, traceroute) le installa apt.\n- Per T3MP3ST: connessione, circa 700 MB liberi, una chiave OpenRouter oppure un modello locale con Ollama.",
+    "## Installazione\n\n```bash\nsudo apt install ./rp-arianna_*_all.deb ./rp-grifone_*_all.deb\nrp-grifone        # oppure: menu › Red Penguin Software › GRIFONE\n```\n\nSolo Linux: non esiste una versione per Windows.",
+    "## Uso lecito\n\nDa usare solo su sistemi e reti propri o con l'autorizzazione scritta del titolare. All'avvio il disclaimer va accettato."
+  ],
+  "installazione": [
+    "sudo apt install ./{deb}"
+  ],
+  "collegamenti": [],
+  "categoria_menu": "Red Penguin Software",
+  "file": [
+    {
+      "nome": "rp-grifone_1.7.1_all.deb",
+      "sha256": "a0eedadcd3941e3320b9e47fa3491f22fa3a37f15d2a21a9e1b6bb5f7999fce0"
+    }
+  ],
+  "pdf": [
+    "GRIFONE_v1.7.1_Scheda.pdf",
+    "GRIFONE_v1.7.1_Manuale_Operativo.pdf",
+    "T3MP3ST_Manuale_Operativo.pdf",
+    "GRIFONE_Credits.pdf"
+  ],
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/GRIFONE",
+  "gruppo": "software",
+  "aggiornato": "2026-12-03",
+  "linux": true,
+  "windows": false,
+  "deb": "https://github.com/Redpenguin67/GRIFONE/releases/download/v1.7.1/rp-grifone_1.7.1_all.deb",
+  "setup": ""
+}
